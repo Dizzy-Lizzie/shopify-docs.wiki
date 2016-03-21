@@ -8,3 +8,4 @@ Step
 1. Navigate to the shopify admin root [page](https://dizzy-lizzie.myshopify.com/admin).
 2. Once you are on the root of the shopify administrative site, click on the orders link on the primary navigation menu as depicted.
 [navigate to orders](https://raw.githubusercontent.com/Dizzy-Lizzie/shopify-docs/master/2016_03_20_20_02_48_Dizzy_Lizzie_Home_Shopify.png)
+![navigate to orders page](https://raw.githubusercontent.com/Dizzy-Lizzie/shopify-docs/master/2016_03_20_20_02_48_Dizzy_Lizzie_Home_Shopify.png)
