@@ -21,3 +21,5 @@ Step
  
 7. A popover menu will appear, make sure you select the radial inputs in the example and click on the button titled *Export Orders*
 ![popover options](https://raw.githubusercontent.com/Dizzy-Lizzie/shopify-docs/master/2016_03_20_21_19_40_Dizzy_Lizzie_Orders_Shopify.png)
+ 
+Please note that any information exported from shopify is NOT authoritative.
