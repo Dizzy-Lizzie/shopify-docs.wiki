@@ -6,6 +6,7 @@ You can export all orders that were created in the in a given date range to a CS
 Step 
  
 1. Navigate to the shopify admin root [page](https://dizzy-lizzie.myshopify.com/admin).
-2. Once you are on the root of the shopify administrative site, click on the orders link on the primary navigation menu as depicted.
-![navigate to orders page](https://raw.githubusercontent.com/Dizzy-Lizzie/shopify-docs/master/2016_03_20_20_02_48_Dizzy_Lizzie_Home_Shopify.png)
+ 
+2. Once you are on the root of the shopify administrative site, click on the orders link on the primary navigation menu as depicted.![navigate to orders page](https://raw.githubusercontent.com/Dizzy-Lizzie/shopify-docs/master/2016_03_20_20_02_48_Dizzy_Lizzie_Home_Shopify.png)
+ 
 3. Click the filter orders button to create a new filter. A tooltip allowing you to create a new filter will appear. Here you should chose the the options displayed in the two select menus before entering a date in the 3rd final input contained in the tooltip. ![create range start filter](https://raw.githubusercontent.com/Dizzy-Lizzie/shopify-docs/master/2016_03_20_21_05_54_Dizzy_Lizzie_Orders_Shopify.png)
